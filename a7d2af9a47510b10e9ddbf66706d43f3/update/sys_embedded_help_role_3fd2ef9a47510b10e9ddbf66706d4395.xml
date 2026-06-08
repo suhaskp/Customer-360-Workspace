@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_rptp_customer3_0.admin" name="x_rptp_customer3_0.admin">3bd2ef9a47510b10e9ddbf66706d4390</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>suhas.kp</sys_created_by>
+        <sys_created_on>2026-06-08 08:48:19</sys_created_on>
+        <sys_id>3fd2ef9a47510b10e9ddbf66706d4395</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>3bd2ef9a47510b10e9ddbf66706d4390</sys_name>
+        <sys_package display_value="Customer360App" source="x_rptp_customer3_0">a7d2af9a47510b10e9ddbf66706d43f3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Customer360App">a7d2af9a47510b10e9ddbf66706d43f3</sys_scope>
+        <sys_update_name>sys_embedded_help_role_3fd2ef9a47510b10e9ddbf66706d4395</sys_update_name>
+        <sys_updated_by>suhas.kp</sys_updated_by>
+        <sys_updated_on>2026-06-08 08:48:19</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
